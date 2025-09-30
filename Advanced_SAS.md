@@ -16,6 +16,3 @@ Welcome to the GouriShankarS.github.io wiki!
 
 ![image](https://github.com/user-attachments/assets/12f8fb3d-f72a-4897-a93d-685dca5d5e1f)
 
-<img width="1179" height="2066" alt="image" src="https://github.com/user-attachments/assets/d567dfaa-97cf-4f28-af17-20378c21909f" />
-
-
