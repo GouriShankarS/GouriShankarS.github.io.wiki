@@ -44,3 +44,8 @@ select avg_height into :var1
 from test;
 quit;
 %put &var1; 
+![image](https://github.com/user-attachments/assets/610ebc29-99cc-454b-a59e-862d63dcd4ce)
+
+![image](https://github.com/user-attachments/assets/36f718dc-332d-4540-87eb-311487fe8ea2)
+![image](https://github.com/user-attachments/assets/624c1e36-a838-4a6a-9cec-a73b88f60593)
+
