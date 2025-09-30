@@ -32,4 +32,15 @@ In the above code, test is a macro; input, ivar and output are local macro varia
 
 How to call a SAS macro -
 %test(input=sashelp.heart, ivar= height, output=test);
-In this
+
+#### Macros 
+proc means data = sashelp.heart noprint;
+var height;
+output out = test mean= avg_height;
+run;
+
+proc sql noprint;
+select avg_height into :var1
+from test;
+quit;
+%put &var1; 
