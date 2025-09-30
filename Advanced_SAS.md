@@ -18,7 +18,7 @@ Welcome to the GouriShankarS.github.io wiki!
 
 ![image](https://github.com/user-attachments/assets/9ca24c60-48eb-4c49-a30b-cc8c04796d5e)
 
-####2. Macro Parameters
+#### 2. Macro Parameters
 
 Suppose you are asked to write a macro that returns mean value of a variable. The analysis variable, input and output data sets are dynamic.
 
